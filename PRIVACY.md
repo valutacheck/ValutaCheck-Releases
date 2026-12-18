@@ -1,6 +1,6 @@
 # Datenschutzerklärung – ValutaCheck
 
-*Stand: Dezember 2026 (App-Version 3.18)*
+*Stand: Dezember 2026 (App-Version 3.23)*
 
 **Verantwortlich:** Kai Dlugosch, Pestalozzistraße 55, 08412 Werdau, Deutschland, E-Mail: info@valutacheck.app, Telefon: +49 15679 848149
 
@@ -32,7 +32,23 @@ Um aktuelle und historische Kurse anzuzeigen, ruft die App öffentlich zugängli
 
 Dabei werden technisch bedingt die **IP-Adresse** und übliche Verbindungsdaten (z. B. Zeitpunkt, Kennung „ValutaCheck-Android“ im User-Agent) an den jeweiligen Server übertragen. Es werden keine Kennungen, keine Standortdaten und keine Inhalte der App mitgesendet. Alle Verbindungen sind verschlüsselt (HTTPS). Für die Verarbeitung durch diese Anbieter gelten deren eigene Datenschutzbestimmungen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (Bereitstellung der Kernfunktion).
 
-**Server außerhalb der EU:** Einige dieser Anbieter betreiben ihre Server außerhalb der Europäischen Union, unter anderem in den USA (z. B. Cloudflare, jsDelivr, CoinGecko, Kraken) sowie in den Ländern der genannten Notenbanken (u. a. Russland, Belarus, Kasachstan, Usbekistan, Aserbaidschan, Kirgisistan, Georgien, Türkei, Ukraine, Moldau, Kanada, Israel, Malaysia, Australien, Indonesien). Für einige dieser Länder gibt es keinen Angemessenheitsbeschluss der EU-Kommission. Die App baut die Verbindung direkt von deinem Gerät auf; übertragen werden dabei nur die IP-Adresse und die Verbindungsdaten. Notenbank-Server werden nur kontaktiert, wenn du die jeweilige Notenbank als Kursquelle auswählst.
+**Server außerhalb der EU:** Einige Anbieter betreiben ihre Server außerhalb der Europäischen Union. Übersicht:
+
+| Dienst | Land der Server bzw. des Betreibers | Wann |
+|---|---|---|
+| jsDelivr / Cloudflare Pages (Wechselkurse) | USA (weltweites Netz) | immer |
+| ExchangeRate-API (Ausweichquelle) | USA (Amazon Web Services) | nur bei Ausfall |
+| Frankfurter / EZB-Referenzkurse (auch CFETS, FBIL, Bank of Thailand) | Standort nicht veröffentlicht | als Kursquelle oder Chart |
+| Nationalbank Belarus | Belarus | Kursverläufe |
+| CoinGecko (Kryptokurse) | Singapur (Server über Cloudflare, USA) | immer bei Krypto |
+| Binance (Krypto-Verlauf, Ausweichquelle) | USA (Amazon Web Services) | Krypto-Charts |
+| Kraken (Krypto-Verlauf) | USA | Krypto-Charts |
+| GitHub (Update-Prüfung, nur GitHub-Version) | USA | 1× täglich |
+| EZB, NBP, ČNB, BNR | EU | nur wenn gewählt |
+| Bank of Russia, NBU, TCMB, NBK, NBG, CBU, CBAR, BNM (Moldau), NBKR | Russland, Ukraine, Türkei, Kasachstan, Georgien, Usbekistan, Aserbaidschan, Moldau, Kirgisistan | nur wenn gewählt |
+| Bank of Canada, Bank of Israel, Bank Negara Malaysia, RBA, Bank Indonesia | Kanada, Israel, Malaysia, Australien, Indonesien | nur wenn gewählt |
+
+Weltweite Netze wie Cloudflare und jsDelivr liefern die Daten oft von Servern in deiner Nähe, auch in der EU. Für einige dieser Länder gibt es keinen Angemessenheitsbeschluss der EU-Kommission (u. a. Russland, Belarus, Türkei). Die App baut die Verbindung direkt von deinem Gerät auf; übertragen werden nur IP-Adresse und Verbindungsdaten. Notenbank-Server werden nur kontaktiert, wenn du die jeweilige Notenbank als Kursquelle auswählst.
 
 ## Update-Prüfung (nur Version außerhalb von Google Play)
 Die direkt installierte Version fragt höchstens einmal am Tag bei GitHub (api.github.com, GitHub Inc., USA) nach, ob eine neuere Version veröffentlicht wurde. Übertragen werden dabei nur die IP-Adresse und die Verbindungsdaten, keine Kennungen oder App-Inhalte. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, auf Sicherheits- und Fehlerbehebungen hinzuweisen). Die Google-Play-Version führt diese Prüfung nicht durch.
@@ -76,7 +92,7 @@ Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschun
 
 # Privacy Policy – ValutaCheck
 
-*Last updated: December 2026 (app version 3.18)*
+*Last updated: December 2026 (app version 3.23)*
 
 **Controller:** Kai Dlugosch, Pestalozzistraße 55, 08412 Werdau, Germany, e-mail: info@valutacheck.app, phone: +49 15679 848149
 
@@ -90,7 +106,23 @@ The app does **not collect, store or transmit any personal data** to the develop
 
 **Update check (version outside Google Play only):** the directly installed version asks GitHub (api.github.com, GitHub Inc., USA) at most once a day whether a newer version has been published. Only your IP address and standard connection data are transmitted, no identifiers or app content. Legal basis: Art. 6(1)(f) GDPR. The Google Play version does not perform this check. If you tap the update card, the app downloads the new version (APK file) directly from GitHub (github.com and GitHub's file server, GitHub Inc., USA) into its own cache and then opens the Android installer; again only your IP address and connection data are transmitted. The file is deleted automatically after the update.
 
-**Servers outside the EU:** some providers operate servers outside the European Union, including the USA and the countries of the central banks listed (e.g. Russia, Belarus). Some of these countries have no EU adequacy decision. The connection is made directly from your device; only your IP address and connection data are transmitted.
+**Servers outside the EU:** some providers operate servers outside the European Union. Overview:
+
+| Service | Country of servers or operator | When |
+|---|---|---|
+| jsDelivr / Cloudflare Pages (exchange rates) | USA (global network) | always |
+| ExchangeRate-API (fallback) | USA (Amazon Web Services) | only on outage |
+| Frankfurter / ECB reference rates (also CFETS, FBIL, Bank of Thailand) | location not published | as rate source or chart |
+| National Bank of Belarus | Belarus | rate history |
+| CoinGecko (crypto prices) | Singapore (servers via Cloudflare, USA) | always for crypto |
+| Binance (crypto history, fallback) | USA (Amazon Web Services) | crypto charts |
+| Kraken (crypto history) | USA | crypto charts |
+| GitHub (update check, GitHub version only) | USA | once a day |
+| ECB, NBP, ČNB, BNR | EU | only if selected |
+| Bank of Russia, NBU, TCMB, NBK, NBG, CBU, CBAR, BNM (Moldova), NBKR | Russia, Ukraine, Turkey, Kazakhstan, Georgia, Uzbekistan, Azerbaijan, Moldova, Kyrgyzstan | only if selected |
+| Bank of Canada, Bank of Israel, Bank Negara Malaysia, RBA, Bank Indonesia | Canada, Israel, Malaysia, Australia, Indonesia | only if selected |
+
+Global networks such as Cloudflare and jsDelivr often serve data from servers near you, including in the EU. Some of these countries have no EU adequacy decision (e.g. Russia, Belarus, Turkey). The connection is made directly from your device; only your IP address and connection data are transmitted. Central bank servers are only contacted if you select that central bank as rate source.
 
 **Widgets:** home-screen widgets reload rates about every 30 minutes while the device is active.
 
