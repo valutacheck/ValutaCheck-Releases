@@ -1,6 +1,6 @@
 # Datenschutzerklärung – ValutaCheck
 
-*Stand: Dezember 2026 (App-Version 3.23)*
+*Stand: Dezember 2026 (App-Version 3.65)*
 
 **Verantwortlich:** Kai Dlugosch, Pestalozzistraße 55, 08412 Werdau, Deutschland, E-Mail: info@valutacheck.app, Telefon: +49 15679 848149
 
@@ -8,7 +8,7 @@
 Die App erhebt, speichert und übermittelt **keine personenbezogenen Daten** an den Entwickler. Sie enthält keine Werbung, kein Tracking, keine Analyse-Dienste und keine Konten.
 
 ## Daten auf dem Gerät
-Einstellungen (ausgewählte Währungen, Farben einschließlich Widget-Farben, Sprache, Schnellwahl-Werte), Kursalarme, zuletzt geladene Wechselkurse, gespeicherte Kursverläufe und ein optional selbst ausgewähltes Hintergrundfoto werden ausschließlich lokal im App-Speicher des Geräts abgelegt. Sie werden **nicht** in die Android-Cloud-Sicherung (Google Drive) aufgenommen und nicht auf ein neues Gerät übertragen. Beim Deinstallieren der App werden sie gelöscht.
+Einstellungen (ausgewählte Währungen, Farben einschließlich Widget-Farben, Sprache, Schnellwahl-Werte, selbst eingegebene eigene Kurse), Kursalarme, zuletzt geladene Wechselkurse, gespeicherte Kursverläufe und ein optional selbst ausgewähltes Hintergrundfoto werden ausschließlich lokal im App-Speicher des Geräts abgelegt. Sie werden **nicht** in die Android-Cloud-Sicherung (Google Drive) aufgenommen und nicht auf ein neues Gerät übertragen. Beim Deinstallieren der App werden sie gelöscht.
 
 Das Foto wird über die Android-Fotoauswahl gewählt; die App erhält keinen Zugriff auf andere Bilder. Es wird verkleinert in den App-Speicher kopiert.
 
@@ -43,7 +43,7 @@ Dabei werden technisch bedingt die **IP-Adresse** und übliche Verbindungsdaten 
 | CoinGecko (Kryptokurse) | Singapur (Server über Cloudflare, USA) | immer bei Krypto |
 | Binance (Krypto-Verlauf, Ausweichquelle) | USA (Amazon Web Services) | Krypto-Charts |
 | Kraken (Krypto-Verlauf) | USA | Krypto-Charts |
-| GitHub (Update-Prüfung, nur GitHub-Version) | USA | 1× täglich |
+| GitHub (Update-Prüfung, nur GitHub-Version) | USA | beim Öffnen der App, höchstens alle 15 Min. |
 | EZB, NBP, ČNB, BNR | EU | nur wenn gewählt |
 | Bank of Russia, NBU, TCMB, NBK, NBG, CBU, CBAR, BNM (Moldau), NBKR | Russland, Ukraine, Türkei, Kasachstan, Georgien, Usbekistan, Aserbaidschan, Moldau, Kirgisistan | nur wenn gewählt |
 | Bank of Canada, Bank of Israel, Bank Negara Malaysia, RBA, Bank Indonesia | Kanada, Israel, Malaysia, Australien, Indonesien | nur wenn gewählt |
@@ -51,7 +51,7 @@ Dabei werden technisch bedingt die **IP-Adresse** und übliche Verbindungsdaten 
 Weltweite Netze wie Cloudflare und jsDelivr liefern die Daten oft von Servern in deiner Nähe, auch in der EU. Für einige dieser Länder gibt es keinen Angemessenheitsbeschluss der EU-Kommission (u. a. Russland, Belarus, Türkei). Die App baut die Verbindung direkt von deinem Gerät auf; übertragen werden nur IP-Adresse und Verbindungsdaten. Notenbank-Server werden nur kontaktiert, wenn du die jeweilige Notenbank als Kursquelle auswählst.
 
 ## Update-Prüfung (nur Version außerhalb von Google Play)
-Die direkt installierte Version fragt höchstens einmal am Tag bei GitHub (api.github.com, GitHub Inc., USA) nach, ob eine neuere Version veröffentlicht wurde. Übertragen werden dabei nur die IP-Adresse und die Verbindungsdaten, keine Kennungen oder App-Inhalte. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, auf Sicherheits- und Fehlerbehebungen hinzuweisen). Die Google-Play-Version führt diese Prüfung nicht durch.
+Die direkt installierte Version fragt beim Öffnen der App, höchstens alle 15 Minuten, und wenn du auf die Update-Karte tippst, bei GitHub (api.github.com, GitHub Inc., USA) nach, ob eine neuere Version veröffentlicht wurde. Übertragen werden dabei nur die IP-Adresse und die Verbindungsdaten, keine Kennungen oder App-Inhalte. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, auf Sicherheits- und Fehlerbehebungen hinzuweisen). Die Google-Play-Version führt diese Prüfung nicht durch.
 
 Tippst du auf die Update-Karte, lädt die App die neue Version (APK-Datei) direkt von GitHub (github.com und der Dateiserver von GitHub, GitHub Inc., USA) in ihren eigenen Zwischenspeicher und öffnet dann das Installationsfenster von Android. Übertragen werden dabei ebenfalls nur IP-Adresse und Verbindungsdaten. Die Datei wird nach dem Update automatisch gelöscht.
 
@@ -92,19 +92,19 @@ Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschun
 
 # Privacy Policy – ValutaCheck
 
-*Last updated: December 2026 (app version 3.23)*
+*Last updated: December 2026 (app version 3.65)*
 
 **Controller:** Kai Dlugosch, Pestalozzistraße 55, 08412 Werdau, Germany, e-mail: info@valutacheck.app, phone: +49 15679 848149
 
 The app does **not collect, store or transmit any personal data** to the developer. It contains no ads, no tracking, no analytics and no accounts.
 
-**On-device data:** settings (including widget colours), rate alerts, the last loaded exchange rates, stored rate history and an optionally selected background photo are stored only locally on the device. They are excluded from Android cloud backup and device-to-device transfer and are deleted when the app is uninstalled.
+**On-device data:** settings (including widget colours and custom rates you enter), rate alerts, the last loaded exchange rates, stored rate history and an optionally selected background photo are stored only locally on the device. They are excluded from Android cloud backup and device-to-device transfer and are deleted when the app is uninstalled.
 
 **Image export:** a chart or comparison image is only shared via the Android share menu or saved to the gallery (Pictures/ValutaCheck) when you choose to.
 
 **Exchange-rate requests:** to show current and historical rates, the app requests public data from jsDelivr / Cloudflare Pages (fawazahmed0 exchange-api), ExchangeRate-API (open.er-api.com, fallback only), Frankfurter (ECB reference rates), the National Bank of the Republic of Belarus (api.nbrb.by), CoinGecko (crypto prices, at most every 10 minutes), Binance and Kraken (crypto price history; Binance also as fallback for crypto prices) and, only if selected as rate source, the servers of the chosen central bank (ECB, Bank of Russia, NBP, NBU, ČNB, BNR, TCMB, NBK, NBG, CBU, CBAR, BNM, NBKR, Bank of Canada, Bank of Israel, Bank Negara Malaysia, Reserve Bank of Australia, Bank Indonesia) or, for CFETS (China), FBIL (India) and the Bank of Thailand, Frankfurter (api.frankfurter.dev). For technical reasons, these servers receive your IP address and standard connection data. No identifiers, location data or app content are sent. All connections use HTTPS. The providers' own privacy policies apply. Legal basis: Art. 6(1)(f) GDPR.
 
-**Update check (version outside Google Play only):** the directly installed version asks GitHub (api.github.com, GitHub Inc., USA) at most once a day whether a newer version has been published. Only your IP address and standard connection data are transmitted, no identifiers or app content. Legal basis: Art. 6(1)(f) GDPR. The Google Play version does not perform this check. If you tap the update card, the app downloads the new version (APK file) directly from GitHub (github.com and GitHub's file server, GitHub Inc., USA) into its own cache and then opens the Android installer; again only your IP address and connection data are transmitted. The file is deleted automatically after the update.
+**Update check (version outside Google Play only):** the directly installed version asks GitHub (api.github.com, GitHub Inc., USA) when the app is opened, at most every 15 minutes, and when you tap the update card, whether a newer version has been published. Only your IP address and standard connection data are transmitted, no identifiers or app content. Legal basis: Art. 6(1)(f) GDPR. The Google Play version does not perform this check. If you tap the update card, the app downloads the new version (APK file) directly from GitHub (github.com and GitHub's file server, GitHub Inc., USA) into its own cache and then opens the Android installer; again only your IP address and connection data are transmitted. The file is deleted automatically after the update.
 
 **Servers outside the EU:** some providers operate servers outside the European Union. Overview:
 
@@ -117,7 +117,7 @@ The app does **not collect, store or transmit any personal data** to the develop
 | CoinGecko (crypto prices) | Singapore (servers via Cloudflare, USA) | always for crypto |
 | Binance (crypto history, fallback) | USA (Amazon Web Services) | crypto charts |
 | Kraken (crypto history) | USA | crypto charts |
-| GitHub (update check, GitHub version only) | USA | once a day |
+| GitHub (update check, GitHub version only) | USA | when the app is opened, at most every 15 min |
 | ECB, NBP, ČNB, BNR | EU | only if selected |
 | Bank of Russia, NBU, TCMB, NBK, NBG, CBU, CBAR, BNM (Moldova), NBKR | Russia, Ukraine, Turkey, Kazakhstan, Georgia, Uzbekistan, Azerbaijan, Moldova, Kyrgyzstan | only if selected |
 | Bank of Canada, Bank of Israel, Bank Negara Malaysia, RBA, Bank Indonesia | Canada, Israel, Malaysia, Australia, Indonesia | only if selected |
