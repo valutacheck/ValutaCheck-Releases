@@ -1,6 +1,6 @@
 # Datenschutzerklärung – ValutaCheck
 
-*Stand: Dezember 2026 (App-Version 3.65)*
+*Stand: Dezember 2026 (App-Version 3.71)*
 
 **Verantwortlich:** Kai Dlugosch, Pestalozzistraße 55, 08412 Werdau, Deutschland, E-Mail: info@valutacheck.app, Telefon: +49 15679 848149
 
@@ -8,7 +8,7 @@
 Die App erhebt, speichert und übermittelt **keine personenbezogenen Daten** an den Entwickler. Sie enthält keine Werbung, kein Tracking, keine Analyse-Dienste und keine Konten.
 
 ## Daten auf dem Gerät
-Einstellungen (ausgewählte Währungen, Farben einschließlich Widget-Farben, Sprache, Schnellwahl-Werte, selbst eingegebene eigene Kurse), Kursalarme, zuletzt geladene Wechselkurse, gespeicherte Kursverläufe und ein optional selbst ausgewähltes Hintergrundfoto werden ausschließlich lokal im App-Speicher des Geräts abgelegt. Sie werden **nicht** in die Android-Cloud-Sicherung (Google Drive) aufgenommen und nicht auf ein neues Gerät übertragen. Beim Deinstallieren der App werden sie gelöscht.
+Einstellungen (ausgewählte Währungen, Farben einschließlich Widget-Farben, Sprache, Schnellwahl-Werte, selbst angelegte eigene Währungen mit Name und Kurs), Kursalarme, zuletzt geladene Wechselkurse, gespeicherte Kursverläufe und ein optional selbst ausgewähltes Hintergrundfoto werden ausschließlich lokal im App-Speicher des Geräts abgelegt. Sie werden **nicht** in die Android-Cloud-Sicherung (Google Drive) aufgenommen und nicht auf ein neues Gerät übertragen. Beim Deinstallieren der App werden sie gelöscht.
 
 Das Foto wird über die Android-Fotoauswahl gewählt; die App erhält keinen Zugriff auf andere Bilder. Es wird verkleinert in den App-Speicher kopiert.
 
@@ -92,13 +92,13 @@ Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschun
 
 # Privacy Policy – ValutaCheck
 
-*Last updated: December 2026 (app version 3.65)*
+*Last updated: December 2026 (app version 3.71)*
 
 **Controller:** Kai Dlugosch, Pestalozzistraße 55, 08412 Werdau, Germany, e-mail: info@valutacheck.app, phone: +49 15679 848149
 
 The app does **not collect, store or transmit any personal data** to the developer. It contains no ads, no tracking, no analytics and no accounts.
 
-**On-device data:** settings (including widget colours and custom rates you enter), rate alerts, the last loaded exchange rates, stored rate history and an optionally selected background photo are stored only locally on the device. They are excluded from Android cloud backup and device-to-device transfer and are deleted when the app is uninstalled.
+**On-device data:** settings (including widget colours and custom currencies you create, with name and rate), rate alerts, the last loaded exchange rates, stored rate history and an optionally selected background photo are stored only locally on the device. They are excluded from Android cloud backup and device-to-device transfer and are deleted when the app is uninstalled.
 
 **Image export:** a chart or comparison image is only shared via the Android share menu or saved to the gallery (Pictures/ValutaCheck) when you choose to.
 
