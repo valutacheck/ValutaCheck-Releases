@@ -1,6 +1,6 @@
 # Datenschutzerklärung – ValutaCheck
 
-*Stand: Dezember 2026 (App-Version 3.78)*
+*Stand: Dezember 2026 (App-Version 4.11)*
 
 **Verantwortlich:** Kai Dlugosch, Pestalozzistraße 55, 08412 Werdau, Deutschland, E-Mail: info@valutacheck.app, Telefon: +49 15679 848149
 
@@ -27,7 +27,7 @@ Um aktuelle und historische Kurse anzuzeigen, ruft die App öffentlich zugängli
 - jsDelivr CDN und Cloudflare Pages (fawazahmed0 exchange-api)
 - ExchangeRate-API (open.er-api.com) – nur als Ausweichquelle
 - Frankfurter (api.frankfurter.dev / api.frankfurter.app) – Referenzkurse der Europäischen Zentralbank; nur wenn als Kursquelle gewählt auch die über Frankfurter bereitgestellten Kurse von CFETS (China), FBIL (Indien) und Bank of Thailand
-- Nationalbank der Republik Belarus (api.nbrb.by) – für ältere Kursverläufe
+- Nationalbank der Republik Belarus (api.nbrb.by) – nur wenn in den Einstellungen als Kursquelle gewählt. Ältere Kursverläufe (vor März 2024) von Währungen ohne EZB-Kurs, z. B. RUB, UAH oder KZT, sind seit Version 4.11 in der App mitgeliefert (amtliche Kurse der Nationalbank); dafür wird kein Server in Belarus mehr kontaktiert.
 - CoinGecko (api.coingecko.com) – aktuelle Kryptokurse, höchstens alle 10 Minuten
 - Binance (data-api.binance.vision, api.binance.com) und Kraken (api.kraken.com) – Kursverlauf von Kryptowährungen; Binance außerdem als Ausweichquelle für aktuelle Kryptokurse
 - nur wenn in den Einstellungen als Kursquelle gewählt: die Server der jeweiligen Notenbank (EZB, Bank of Russia, NBP, NBU, ČNB, BNR, TCMB, NBK, NBG, CBU, CBAR, BNM, NBKR, Bank of Canada, Bank of Israel, Bank Negara Malaysia, Reserve Bank of Australia, Bank Indonesia)
@@ -41,7 +41,7 @@ Dabei werden technisch bedingt die **IP-Adresse** und übliche Verbindungsdaten 
 | jsDelivr / Cloudflare Pages (Wechselkurse) | USA (weltweites Netz) | immer |
 | ExchangeRate-API (Ausweichquelle) | USA (Amazon Web Services) | nur bei Ausfall |
 | Frankfurter / EZB-Referenzkurse (auch CFETS, FBIL, Bank of Thailand) | Standort nicht veröffentlicht | als Kursquelle oder Chart |
-| Nationalbank Belarus | Belarus | Kursverläufe |
+| Nationalbank Belarus | Belarus | nur wenn gewählt |
 | CoinGecko (Kryptokurse) | Singapur (Server über Cloudflare, USA) | immer bei Krypto |
 | Binance (Krypto-Verlauf, Ausweichquelle) | USA (Amazon Web Services) | Krypto-Charts |
 | Kraken (Krypto-Verlauf) | USA | Krypto-Charts |
@@ -94,7 +94,7 @@ Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschun
 
 # Privacy Policy – ValutaCheck
 
-*Last updated: December 2026 (app version 3.78)*
+*Last updated: December 2026 (app version 4.11)*
 
 **Controller:** Kai Dlugosch, Pestalozzistraße 55, 08412 Werdau, Germany, e-mail: info@valutacheck.app, phone: +49 15679 848149
 
@@ -104,7 +104,7 @@ The app does **not collect, store or transmit any personal data** to the develop
 
 **Image export:** a chart or comparison image is only shared via the Android share menu or saved to the gallery (Pictures/ValutaCheck) when you choose to.
 
-**Exchange-rate requests:** to show current and historical rates, the app requests public data from jsDelivr / Cloudflare Pages (fawazahmed0 exchange-api), ExchangeRate-API (open.er-api.com, fallback only), Frankfurter (ECB reference rates), the National Bank of the Republic of Belarus (api.nbrb.by), CoinGecko (crypto prices, at most every 10 minutes), Binance and Kraken (crypto price history; Binance also as fallback for crypto prices) and, only if selected as rate source, the servers of the chosen central bank (ECB, Bank of Russia, NBP, NBU, ČNB, BNR, TCMB, NBK, NBG, CBU, CBAR, BNM, NBKR, Bank of Canada, Bank of Israel, Bank Negara Malaysia, Reserve Bank of Australia, Bank Indonesia) or, for CFETS (China), FBIL (India) and the Bank of Thailand, Frankfurter (api.frankfurter.dev). For technical reasons, these servers receive your IP address and standard connection data. No identifiers, location data or app content are sent. All connections use HTTPS. The providers' own privacy policies apply. Legal basis: Art. 6(1)(f) GDPR.
+**Exchange-rate requests:** to show current and historical rates, the app requests public data from jsDelivr / Cloudflare Pages (fawazahmed0 exchange-api), ExchangeRate-API (open.er-api.com, fallback only), Frankfurter (ECB reference rates), the National Bank of the Republic of Belarus (api.nbrb.by, only if selected as rate source; older rate history before March 2024 for currencies without an ECB rate, e.g. RUB, UAH or KZT, has been bundled with the app since version 4.11, so no server in Belarus is contacted for it), CoinGecko (crypto prices, at most every 10 minutes), Binance and Kraken (crypto price history; Binance also as fallback for crypto prices) and, only if selected as rate source, the servers of the chosen central bank (ECB, Bank of Russia, NBP, NBU, ČNB, BNR, TCMB, NBK, NBG, CBU, CBAR, BNM, NBKR, Bank of Canada, Bank of Israel, Bank Negara Malaysia, Reserve Bank of Australia, Bank Indonesia) or, for CFETS (China), FBIL (India) and the Bank of Thailand, Frankfurter (api.frankfurter.dev). For technical reasons, these servers receive your IP address and standard connection data. No identifiers, location data or app content are sent. All connections use HTTPS. The providers' own privacy policies apply. Legal basis: Art. 6(1)(f) GDPR.
 
 **Update check (version outside Google Play only):** the directly installed version asks GitHub (api.github.com, GitHub Inc., USA) when the app is opened, at most every 15 minutes, and when you tap the update card, whether a newer version has been published. Only your IP address and standard connection data are transmitted, no identifiers or app content. Legal basis: Art. 6(1)(f) GDPR. The Google Play version does not perform this check. If you tap the update card, the app downloads the new version (APK file) directly from GitHub (github.com and GitHub's file server, GitHub Inc., USA) into its own cache and then opens the Android installer; again only your IP address and connection data are transmitted. The file is deleted automatically after the update.
 
@@ -115,7 +115,7 @@ The app does **not collect, store or transmit any personal data** to the develop
 | jsDelivr / Cloudflare Pages (exchange rates) | USA (global network) | always |
 | ExchangeRate-API (fallback) | USA (Amazon Web Services) | only on outage |
 | Frankfurter / ECB reference rates (also CFETS, FBIL, Bank of Thailand) | location not published | as rate source or chart |
-| National Bank of Belarus | Belarus | rate history |
+| National Bank of Belarus | Belarus | only if selected |
 | CoinGecko (crypto prices) | Singapore (servers via Cloudflare, USA) | always for crypto |
 | Binance (crypto history, fallback) | USA (Amazon Web Services) | crypto charts |
 | Kraken (crypto history) | USA | crypto charts |
